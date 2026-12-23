@@ -1,0 +1,179 @@
+{
+    "audit_metadata": {
+        "snapshot_date_utc": "2026-12-22",
+        "invoices_row_count": 50000,
+        "line_items_row_count": 150000
+    },
+    "missing_value_percentages": {
+        "invoices": {
+            "invoice_id": 0.0,
+            "vendor_id": 1.01,
+            "invoice_date": 0.0,
+            "due_date": 0.0,
+            "currency": 0.0,
+            "subtotal": 0.0,
+            "tax_rate": 0.0,
+            "tax_amount": 0.29,
+            "total_amount": 0.36,
+            "payment_status": 0.0
+        },
+        "line_items": {
+            "line_item_id": 0.0,
+            "invoice_id": 0.0,
+            "product_name": 0.0,
+            "quantity": 0.1,
+            "unit_price": 0.12,
+            "line_total": 0.0867
+        }
+    },
+    "unusual_placeholder_counts": {
+        "invoices": {
+            "invoice_id": 0,
+            "vendor_id": 0,
+            "invoice_date": 0,
+            "due_date": 0,
+            "currency": 0,
+            "subtotal": 0,
+            "tax_rate": 0,
+            "tax_amount": 0,
+            "total_amount": 0,
+            "payment_status": 0
+        },
+        "line_items": {
+            "line_item_id": 0,
+            "invoice_id": 0,
+            "product_name": 0,
+            "quantity": 0,
+            "unit_price": 0,
+            "line_total": 0
+        }
+    },
+    "entity_counts": {
+        "distinct_vendors_trimmed": 1200,
+        "duplicate_invoice_ids_beyond_first": 250,
+        "duplicate_line_item_ids_beyond_first": 0
+    },
+    "distributions": {
+        "currency_as_received": {
+            "USD": 17080,
+            "PKR": 10795,
+            "EUR": 7101,
+            "GBP": 6929,
+            "AED": 4501,
+            "CAD": 3039,
+            "usd": 113,
+            " USD ": 83,
+            "pkr": 72,
+            "gbp": 53,
+            "eur": 51,
+            " PKR ": 37,
+            "aed": 33,
+            " EUR ": 31,
+            " GBP ": 27,
+            " AED ": 21,
+            "cad": 18,
+            " CAD ": 16
+        },
+        "currency_normalized": {
+            "USD": 17276,
+            "PKR": 10904,
+            "EUR": 7183,
+            "GBP": 7009,
+            "AED": 4555,
+            "CAD": 3073
+        },
+        "tax_rate_as_received": {
+            "0.00": 14296,
+            "0.05": 10624,
+            "0.10": 6700,
+            "0.20": 4699,
+            "0.08": 4217,
+            "0.18": 2738,
+            "0.15": 2712,
+            "0.17": 2700,
+            "0.13": 1019,
+            "-999": 160,
+            "18.00": 49,
+            "5.00": 45,
+            "1.25": 41
+        }
+    },
+    "total_amount_quantiles": {
+        "pooled_check_only": {
+            "p01": 12.6714,
+            "p05": 41.3095,
+            "p50": 804.345,
+            "p95": 371715.884,
+            "p99": 1071535.153
+        },
+        "by_normalized_currency": {
+            "AED": {
+                "p01": 35.6508,
+                "p05": 106.106,
+                "p50": 1413.72,
+                "p95": 11971.868,
+                "p99": 22394.0376
+            },
+            "CAD": {
+                "p01": 14.1315,
+                "p05": 39.9595,
+                "p50": 565.135,
+                "p95": 4771.3395,
+                "p99": 9681.579
+            },
+            "EUR": {
+                "p01": 9.403,
+                "p05": 27.992,
+                "p50": 379.8,
+                "p95": 2994.1895,
+                "p99": 6440.046
+            },
+            "GBP": {
+                "p01": 7.6002,
+                "p05": 23.373,
+                "p50": 316.14,
+                "p95": 2580.229,
+                "p99": 5038.2858
+            },
+            "PKR": {
+                "p01": 3670.1448,
+                "p05": 11187.014,
+                "p50": 138207.51,
+                "p95": 1016787.9705,
+                "p99": 2179820.8352
+            },
+            "USD": {
+                "p01": 10.823,
+                "p05": 34.86,
+                "p50": 459.3,
+                "p95": 3510.775,
+                "p99": 7324.3555
+            }
+        },
+        "unparseable_total_amount_count": 0
+    },
+    "data_quality_issues": {
+        "invoices": {
+            "missing_vendor_ids": 505,
+            "duplicate_invoice_ids": 250,
+            "future_invoice_dates_after_2026_12_22": 195,
+            "invalid_format_invoice_dates": 0,
+            "invalid_format_due_dates": 0,
+            "due_date_before_invoice_date": 0,
+            "out_of_bounds_tax_rates": 295,
+            "unparseable_tax_rates": 0,
+            "tax_amount_missing_inputs": 145,
+            "tax_amount_arithmetic_failures": 295,
+            "total_amount_missing_inputs": 325,
+            "total_amount_arithmetic_failures": 435
+        },
+        "line_items": {
+            "non_positive_quantities": 460,
+            "non_whole_quantities": 0,
+            "negative_unit_prices": 210,
+            "line_total_missing_inputs": 460,
+            "line_total_arithmetic_failures": 1250,
+            "orphan_line_items": 240
+        }
+    }
+}
