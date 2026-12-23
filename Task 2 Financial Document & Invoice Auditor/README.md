@@ -30,7 +30,7 @@ This repository implements the initial data ingestion and auditing pipeline for 
 2. **Create and activate a Python virtual environment:**
    ```bash
    python -m venv venv
-   source venv/bin/activate  # On Windows: venv\Scripts\activate
+   .\venv\Scripts\activate
    ```
 3. **Install pinned dependencies (`pandas`, `numpy`, `pytest`):**
    ```bash
