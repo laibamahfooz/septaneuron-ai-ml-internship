@@ -24,8 +24,8 @@ This repository implements the initial data ingestion and auditing pipeline for 
 ## Installation & Environment Setup
 1. **Clone the repository:**
    ```bash
-   git clone <your-repo-url>
-   cd <your-repo-name>
+   git clone https://github.com/laibamahfooz/septaneuron-ai-ml-internship
+   cd septaneuron-ai-ml-internship
    ```
 2. **Create and activate a Python virtual environment:**
    ```bash
